@@ -1,0 +1,16 @@
+C:\Users\Profesor\Documents\DI\Proyectos\Algoritmos\bin\Debug\Algoritmos.exe.config
+C:\Users\Profesor\Documents\DI\Proyectos\Algoritmos\bin\Debug\Algoritmos.exe
+C:\Users\Profesor\Documents\DI\Proyectos\Algoritmos\bin\Debug\Algoritmos.pdb
+C:\Users\Profesor\Documents\DI\Proyectos\Algoritmos\obj\Debug\Algoritmos.csproj.AssemblyReference.cache
+C:\Users\Profesor\Documents\DI\Proyectos\Algoritmos\obj\Debug\Algoritmos.csproj.CoreCompileInputs.cache
+C:\Users\Profesor\Documents\DI\Proyectos\Algoritmos\obj\Debug\Algoritmos.exe
+C:\Users\Profesor\Documents\DI\Proyectos\Algoritmos\obj\Debug\Algoritmos.pdb
+C:\Users\Profesor\Documents\DI\Proyectos\Algoritmos\obj\Debug\Algoritmos.exe.config
+C:\Users\jorge\Downloads\Muestra de Algoritmos\Algoritmos\bin\Debug\Algoritmos.exe.config
+C:\Users\jorge\Downloads\Muestra de Algoritmos\Algoritmos\bin\Debug\Algoritmos.exe
+C:\Users\jorge\Downloads\Muestra de Algoritmos\Algoritmos\bin\Debug\Algoritmos.pdb
+C:\Users\jorge\Downloads\Muestra de Algoritmos\Algoritmos\obj\Debug\Algoritmos.csproj.AssemblyReference.cache
+C:\Users\jorge\Downloads\Muestra de Algoritmos\Algoritmos\obj\Debug\Algoritmos.exe.config
+C:\Users\jorge\Downloads\Muestra de Algoritmos\Algoritmos\obj\Debug\Algoritmos.csproj.CoreCompileInputs.cache
+C:\Users\jorge\Downloads\Muestra de Algoritmos\Algoritmos\obj\Debug\Algoritmos.exe
+C:\Users\jorge\Downloads\Muestra de Algoritmos\Algoritmos\obj\Debug\Algoritmos.pdb
